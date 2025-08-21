@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">RentalUAPK</string>
+    <string-array name="property_type">
+        <item>Choose Property Types</item>
+        <item>Flat</item>
+        <item>House</item>
+        <item>Bungalow</item>
+        <item>Apartment</item>
+        <item>Farmhouse</item>
+    </string-array>
+    <string-array name="bedRoom_type">
+        <item>Choose Bedroom Types</item>
+        <item>studio</item>
+        <item>One</item>
+        <item>Two</item>
+        <item>Master Bedroom Only</item>
+        <item>Dormitory Style</item>
+    </string-array>
+    <string-array name="furniture_types">
+        <item>Choose Furniture Types</item>
+        <item>Furnished</item>
+        <item>Unfurnished</item>
+        <item>Part Furnished</item>
+        <item>Fully Furnished</item>
+        <item>Custom Furnished</item>
+    </string-array>
+</resources>

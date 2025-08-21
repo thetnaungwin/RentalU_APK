@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:padding="16dp"
+    tools:context=".PostDetailActivity">
+
+    <!-- Back Button -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/btnBack"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="8dp"
+        android:contentDescription="Back"
+        app:srcCompat="@drawable/baseline_arrow_back_24"
+        android:tint="#3C4FC2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Edit Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEdit"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="Edit"
+        android:textAllCaps="false"
+        android:textColor="#3C4FC2"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnDelete"
+        app:layout_constraintBaseline_toBaselineOf="@id/btnDelete"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- Delete Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDelete"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="Delete"
+        android:textAllCaps="false"
+        android:textColor="#D32F2F"
+        app:cornerRadius="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- House Image -->
+    <ImageView
+        android:id="@+id/imageHouse"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="House Image"
+        android:background="@android:color/darker_gray"
+        android:elevation="4dp"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Reference Number Label -->
+    <TextView
+        android:id="@+id/labelReferenceNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reference Number:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/imageHouse"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Reference Number Value -->
+    <TextView
+        android:id="@+id/textReferenceNumber"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="REF123456"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelReferenceNumber"
+        app:layout_constraintStart_toEndOf="@id/labelReferenceNumber"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Property Type Label -->
+    <TextView
+        android:id="@+id/labelPropertyType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Property Type:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelReferenceNumber"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Property Type Value -->
+    <TextView
+        android:id="@+id/textPropertyType"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="House"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelPropertyType"
+        app:layout_constraintStart_toEndOf="@id/labelPropertyType"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Bedrooms Label -->
+    <TextView
+        android:id="@+id/labelBedrooms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bedrooms:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelPropertyType"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Bedrooms Value -->
+    <TextView
+        android:id="@+id/textBedrooms"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Two"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelBedrooms"
+        app:layout_constraintStart_toEndOf="@id/labelBedrooms"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Date & Time Label -->
+    <TextView
+        android:id="@+id/labelDateTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Added On:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelBedrooms"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Date & Time Value -->
+    <TextView
+        android:id="@+id/textDateTime"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="2025-08-07 15:30"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelDateTime"
+        app:layout_constraintStart_toEndOf="@id/labelDateTime"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Monthly Rent Label -->
+    <TextView
+        android:id="@+id/labelRentPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Monthly Rent:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelDateTime"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Monthly Rent Value -->
+    <TextView
+        android:id="@+id/textRentPrice"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="$1200"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelRentPrice"
+        app:layout_constraintStart_toEndOf="@id/labelRentPrice"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Furniture Type Label -->
+    <TextView
+        android:id="@+id/labelFurniture"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Furniture Type:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelRentPrice"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Furniture Type Value -->
+    <TextView
+        android:id="@+id/textFurniture"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Furnished"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelFurniture"
+        app:layout_constraintStart_toEndOf="@id/labelFurniture"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Remarks Label -->
+    <TextView
+        android:id="@+id/labelRemarks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remarks:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelFurniture"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Remarks Value -->
+    <TextView
+        android:id="@+id/textRemarks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Spacious and well-lit house."
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/labelFurniture"
+        app:layout_constraintStart_toEndOf="@id/labelRemarks"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Reporter Name Label -->
+    <TextView
+        android:id="@+id/labelReporterName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reported by:"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/textRemarks"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Reporter Name Value -->
+    <TextView
+        android:id="@+id/textReporterName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="John Doe"
+        android:textColor="#555555"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/labelReporterName"
+        app:layout_constraintStart_toEndOf="@id/labelReporterName"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
